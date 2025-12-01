@@ -1,0 +1,29 @@
+# Node.js deps
+node_modules/
+
+# Env files (обычно хранят токены, пароли, ключи)
+.env
+.env.local
+.env.*.local
+
+# Логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Build / dist
+dist/
+build/
+
+# Optional cache
+.cache/
+.tmp/
